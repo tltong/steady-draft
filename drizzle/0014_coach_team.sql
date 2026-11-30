@@ -1,0 +1,1 @@
+ALTER TABLE `accounts` ADD `coach_team` text DEFAULT 'oppa' NOT NULL;

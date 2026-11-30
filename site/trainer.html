@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="same-origin">
+  <meta name="theme-color" content="#f9f6ef">
+  <title>Coach dashboard · Steady</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/trainer.js"></script>
+</head>
+<body data-view="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Steady</a>
+      <button id="trainer-sign-out" class="account-button" type="button">Sign out</button>
+    </div>
+  </header>
+  <main class="shell trainer-page" id="main" tabindex="-1">
+    <h1 id="trainer-heading">Coach dashboard</h1>
+    <nav class="plan-tabs trainer-nav" id="trainer-nav" aria-label="Dashboard" hidden></nav>
+    <p id="trainer-error" class="diet-error" role="alert" hidden></p>
+    <p id="trainer-status" role="status">Loading…</p>
+    <div id="trainer-content"></div>
+  </main>
+</body>
+</html>

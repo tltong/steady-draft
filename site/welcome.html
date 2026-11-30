@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="same-origin">
+  <meta name="theme-color" content="#f9f6ef">
+  <title>Welcome · Steady</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/welcome.css">
+  <script type="module" src="/welcome.js"></script>
+</head>
+<body data-coach-team="oppa">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Steady</a>
+      <button class="account-button" id="welcome-sign-out" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="shell welcome-page" id="main" tabindex="-1">
+    <p id="welcome-status" role="status">Getting your welcome guide ready…</p>
+    <section class="diet-panel welcome-choice" id="welcome-choice" hidden>
+      <h1 tabindex="-1">Do you have a personal coach?</h1>
+      <p>Use the invite code from your coach to link with them. If you’re getting started on your own, your <span id="welcome-team">Oppa</span> coaches will guide you through the Steady plan.</p>
+      <div class="welcome-actions">
+        <button class="button" id="welcome-have-coach" type="button">I have a personal coach</button>
+        <button class="account-button" id="welcome-use-oppa" type="button">Continue with Oppa coaches</button>
+      </div>
+    </section>
+
+    <section class="diet-panel welcome-choice" id="welcome-invite" hidden>
+      <h1 tabindex="-1">Enter your coach’s code</h1>
+      <form id="welcome-invite-form">
+        <label for="welcome-code">Six-character invite code</label>
+        <input id="welcome-code" name="code" type="text" spellcheck="false" autocomplete="off" autocapitalize="characters"
+          aria-describedby="welcome-code-hint" pattern="[A-Za-z0-9]{6}" maxlength="6" required>
+        <p id="welcome-code-hint">The code can contain letters and numbers.</p>
+        <div class="welcome-actions">
+          <button class="account-button" id="welcome-choice-back" type="button">Back</button>
+          <button class="button" type="submit">Find my coach</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="diet-panel welcome-choice" id="welcome-confirm" hidden>
+      <h1 id="welcome-coach-name" tabindex="-1"></h1>
+      <img id="welcome-preview-photo" class="welcome-preview-photo" width="104" height="104" alt="" hidden>
+      <p>Linking lets your coach assign your plan and see your progress, including any weight you log.</p>
+      <div class="welcome-actions">
+        <button class="account-button" id="welcome-edit-code" type="button">Change code</button>
+        <button class="button" id="welcome-link-coach" type="button">Link my coach</button>
+      </div>
+    </section>
+
+    <section class="diet-panel welcome-guide" id="welcome-guide" hidden>
+      <div class="welcome-photo">
+        <img id="welcome-guide-photo" width="1080" height="720" alt="" hidden>
+        <div id="welcome-photo-fallback" class="welcome-photo-fallback" aria-hidden="true" hidden></div>
+      </div>
+      <div class="welcome-guide-content">
+        <div class="welcome-progress">
+          <p id="welcome-step"></p>
+          <progress id="welcome-progress" max="3" value="1" aria-label="Welcome guide progress"></progress>
+        </div>
+        <h1 id="welcome-heading" tabindex="-1"></h1>
+        <p id="welcome-coach" class="welcome-coach"></p>
+        <p id="welcome-copy"></p>
+        <div class="welcome-actions">
+          <button class="account-button" id="welcome-previous" type="button">Back</button>
+          <button class="button" id="welcome-next" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="welcome-error" class="diet-error" role="alert" hidden></p>
+    <button class="account-button" id="welcome-retry" type="button" hidden>Reload welcome guide</button>
+  </main>
+</body>
+</html>

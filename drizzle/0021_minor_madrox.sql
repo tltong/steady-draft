@@ -1,0 +1,1 @@
+ALTER TABLE `coach_moments` ADD `acknowledged_at` integer;

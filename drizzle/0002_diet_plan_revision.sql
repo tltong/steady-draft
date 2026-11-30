@@ -1,0 +1,1 @@
+ALTER TABLE `diet_plans` ADD `revision` text;

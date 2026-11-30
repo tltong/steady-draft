@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ef">
+  <meta name="description" content="Steady is a weight loss programme built around habits you can practise one week at a time.">
+  <title>Steady · Weight Loss Programme</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/account.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Steady
+      </a>
+      <nav aria-label="Account">
+        <a class="account-button dashboard-link" href="/dashboard" id="dashboard-link" hidden>Dashboard</a>
+        <button class="account-button" id="account-button" type="button" aria-haspopup="dialog" hidden>Sign in</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell home-intro" id="main" tabindex="-1">
+    <div class="home-copy">
+      <h1>A steady <em>weight loss</em> programme.</h1>
+      <p>Build healthier habits one week at a time.</p>
+      <button class="button" id="home-create-account" type="button" aria-haspopup="dialog">Create an account</button>
+      <a class="button" href="/dashboard" id="start-diet-link" hidden>Open your plan</a>
+    </div>
+    <section class="home-coaches" aria-labelledby="home-coaches-title">
+      <h2 id="home-coaches-title">Meet your coaches</h2>
+      <ul class="home-coach-roles" role="list">
+        <li><strong>Diet coach</strong><span>Build weekly eating habits and track how often you follow them.</span></li>
+        <li><strong>Exercise coach</strong><span>Build a routine with daily steps and workouts that progress by level.</span></li>
+        <li><strong>Gourmet coach</strong><span>Find breakfast ideas, breads, and healthier options for eating out.</span></li>
+      </ul>
+    </section>
+    <section class="home-coaches home-teams" aria-label="Coach teams">
+      <p>Choose the Oppa or Noona team when you sign up. Manage your team or link a personal coach in the Coaches pane.</p>
+      <div class="home-team-photos">
+        <figure>
+          <img src="/assets/steady-coaches.webp" width="1320" height="880"
+               alt="The Diet coach in a rust apron, Exercise coach in a green workout shirt, and Gourmet coach in a denim shirt">
+          <figcaption>Oppa coaches</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/steady-noona-coaches.webp" width="1320" height="880"
+               alt="The Diet coach in a sage apron, Exercise coach in a plum workout shirt, and Gourmet coach in a denim apron">
+          <figcaption>Noona coaches</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="home-food-photos">
+      <img src="/assets/weekly-plan.webp" width="1152" height="768" loading="lazy"
+           alt="A bowl of grains, greens, avocado, radishes, and roasted vegetables">
+      <img src="/assets/preparing-lunch.webp" width="680" height="1020" loading="lazy"
+           alt="Hands preparing cucumber and fresh herbs on a wooden chopping board">
+    </div>
+  </main>
+
+  <dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title" aria-describedby="account-switch-label">
+    <button class="account-close" id="account-close" type="button" aria-label="Close account window">×</button>
+    <h2 id="account-title">Sign in</h2>
+    <p id="account-error" class="account-error" role="alert" hidden></p>
+    <div class="account-switch-line">
+      <p id="account-switch-label">New to Steady? Create an account before signing in.</p>
+      <button id="account-switch" type="button">Create an account</button>
+    </div>
+    <form id="account-form" method="post">
+      <div class="trainer-signup-choice" id="trainer-signup-choice" hidden>
+        <label><input id="trainer-signup" type="checkbox"> Sign up as a coach</label>
+      </div>
+      <div class="trainer-display-name" id="trainer-display-field" hidden>
+        <label for="trainer-display-name">Coach display name</label>
+        <input id="trainer-display-name" maxlength="80" autocomplete="name">
+      </div>
+      <fieldset class="coach-team-choices" id="account-coach-team" hidden>
+        <legend>Choose your coaches</legend>
+        <div>
+          <label><input type="radio" name="coachTeam" value="oppa" checked> Oppa coaches</label>
+          <label><input type="radio" name="coachTeam" value="noona"> Noona coaches</label>
+        </div>
+      </fieldset>
+      <div id="account-greeting-field" hidden>
+        <label for="account-greeting-name">What should we call you? (optional)</label>
+        <input id="account-greeting-name" maxlength="60" autocomplete="given-name">
+      </div>
+      <label for="account-username">Username</label>
+      <input id="account-username" name="username" autocomplete="username" minlength="3" maxlength="24"
+             pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,23}" autocapitalize="none" spellcheck="false" required
+             aria-describedby="username-hint">
+      <p class="field-hint" id="username-hint" hidden>3–24 characters. Use letters, numbers, underscores, or hyphens. Start with a letter or number.</p>
+      <label for="account-pin">PIN</label>
+      <input id="account-pin" name="pin" type="password" autocomplete="current-password"
+             inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" required aria-describedby="pin-hint">
+      <p class="field-hint" id="pin-hint">Use six digits.</p>
+      <button class="button account-submit" id="account-submit" type="submit">Sign in</button>
+    </form>
+  </dialog>
+
+</body>
+</html>

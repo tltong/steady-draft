@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ef">
+  <meta name="robots" content="noindex">
+  <title>Your plan · Steady</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body data-coach-team="oppa" data-coach-linked="false">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Steady
+      </a>
+      <div class="dashboard-header-actions">
+        <!-- admin-link -->
+        <button class="account-button" type="button" id="edit-greeting-name" aria-haspopup="dialog" data-greeting-name="">
+          <bdi id="greeting-name-label">Your name</bdi>
+        </button>
+        <button class="account-button" type="button" id="diet-sign-out">Sign out</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell diet-dashboard" id="main" tabindex="-1">
+    <nav class="plan-tabs" aria-label="Dashboard">
+      <a href="/dashboard" data-dashboard-pane="diet" id="diet-tab" aria-current="page">Plan</a>
+      <a href="/dashboard?plan=exercise" data-dashboard-pane="exercise" id="exercise-tab" hidden>Exercise</a>
+      <a href="/dashboard?plan=progress" data-dashboard-pane="progress">Progress</a>
+      <a href="/dashboard?plan=gourmet" data-dashboard-pane="gourmet">Gourmet</a>
+      <a href="/dashboard?plan=coaches" data-dashboard-pane="coaches">Coaches</a>
+      <a href="/dashboard?plan=messages" data-dashboard-pane="messages" hidden>Coach Messages</a>
+      <a href="/dashboard?plan=weight" data-dashboard-pane="weight">Weight</a>
+    </nav>
+    <h1 id="dashboard-heading" tabindex="-1">Your Steady plan</h1>
+    <p class="diet-error" id="dashboard-error" role="alert" hidden></p>
+    <div id="dashboard-gourmet" hidden><template id="gourmet-content">
+      <section class="gourmet-intro" aria-labelledby="gourmet-intro-title">
+        <img data-oppa-src="/assets/gourmet-coach-intro.webp" data-noona-src="/assets/noona-gourmet-intro.webp" data-noona-alt="Your gourmet coach greets you from her kitchen" width="1080" height="720"
+             alt="Your Gourmet coach welcomes you from a sunlit kitchen">
+        <div>
+          <h2 id="gourmet-intro-title">Meet your Gourmet coach</h2>
+          <p>“I’ll help you put your Steady plan into practice with simple breakfasts, breads worth trying, and ideas for what to order when you eat out.”</p>
+        </div>
+      </section>
+      <details class="gourmet-section">
+        <summary><h2>Healthy breakfast</h2></summary>
+        <article class="gourmet-recipe" aria-labelledby="omelette-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="omelette-title">Spinach and mushroom omelette</h3>
+            <p>For one serving, use 2 eggs, a handful of baby spinach, 3–4 mushrooms and 1 tsp olive oil.</p>
+          </header>
+          <ol class="gourmet-steps">
+            <li>
+              <figure>
+                <img src="/assets/gourmet-omelette-prep.webp" width="720" height="480" loading="lazy" alt="Two eggs, fresh baby spinach and sliced brown mushrooms on a wooden counter">
+                <figcaption>
+                  <strong>Prep the ingredients</strong>
+                  <p>Beat the eggs, slice the mushrooms and rinse the spinach.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="/assets/gourmet-omelette-cook.webp" width="720" height="480" loading="lazy" alt="An omelette cooking in a skillet with sautéed mushrooms and spinach on one side">
+                <figcaption>
+                  <strong>Cook and fold</strong>
+                  <p>Sauté the mushrooms in olive oil. Add the spinach until it wilts, then set the filling aside. Cook the eggs until set, add the filling and fold.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="gourmet-serving">
+              <figure>
+                <img data-oppa-src="/assets/gourmet-omelette-serve.webp" data-noona-src="/assets/noona-gourmet-omelette.webp" data-noona-alt="Your gourmet coach holds out the spinach and mushroom omelette" width="1020" height="680" loading="lazy" alt="Your gourmet coach, in a rolled-sleeve denim shirt, holds out the finished spinach and mushroom omelette">
+                <figcaption>
+                  <strong>Serve warm</strong>
+                  <p>“A little cracked black pepper finishes it nicely.” <span>— Your gourmet coach</span></p>
+                </figcaption>
+              </figure>
+            </li>
+          </ol>
+        </article>
+        <article class="gourmet-recipe" aria-labelledby="avocado-toast-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="avocado-toast-title">Avocado and scrambled egg toast</h3>
+            <p>For one serving, use 2 eggs, ½ a ripe avocado, 1–2 slices of wholewheat or sourdough bread and 1 tsp olive oil.</p>
+          </header>
+          <ol class="gourmet-steps">
+            <li>
+              <figure>
+                <img src="/assets/gourmet-avocado-toast-prep.webp" width="720" height="480" loading="lazy" alt="A halved avocado, two eggs and slices of bread on a wooden board">
+                <figcaption>
+                  <strong>Prep the toast</strong>
+                  <p>Toast the bread, mash the avocado with a fork and beat the eggs.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="/assets/gourmet-avocado-toast-cook.webp" width="720" height="480" loading="lazy" alt="Soft scrambled eggs in a skillet with a wooden spatula">
+                <figcaption>
+                  <strong>Scramble the eggs</strong>
+                  <p>Warm the olive oil over low heat. Add the eggs and stir gently until they’re set.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="gourmet-serving">
+              <figure>
+                <img data-oppa-src="/assets/gourmet-avocado-toast-coach-angle.webp" data-noona-src="/assets/noona-gourmet-avocado.webp" data-noona-alt="Your gourmet coach shows her avocado and scrambled egg toast" width="1080" height="720" loading="lazy" alt="Your gourmet coach presents avocado and scrambled egg toast while holding a fork">
+                <figcaption>
+                  <strong>Put it together</strong>
+                  <p>Spread the avocado on the toast and spoon the eggs on top. “Try a squeeze of lemon over the avocado.” <span>— Your gourmet coach</span></p>
+                </figcaption>
+              </figure>
+            </li>
+          </ol>
+        </article>
+        <article class="gourmet-recipe" aria-labelledby="yoghurt-bowl-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="yoghurt-bowl-title">Greek yoghurt bowl with blueberries</h3>
+            <p>For one serving, use ¾ cup plain unsweetened Greek yoghurt, ¼ cup blueberries, 2 tbsp mixed nuts and 1 tsp chia seeds.</p>
+          </header>
+          <ol class="gourmet-steps">
+            <li>
+              <figure>
+                <img src="/assets/gourmet-yoghurt-bowl-prep.webp" width="720" height="480" loading="lazy" alt="Plain Greek yoghurt, blueberries, mixed nuts and a teaspoon of chia seeds on a wooden counter">
+                <figcaption>
+                  <strong>Prep the toppings</strong>
+                  <p>Rinse the blueberries, roughly chop the nuts and spoon the yoghurt into a bowl.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="/assets/gourmet-yoghurt-bowl-assemble.webp" width="720" height="480" loading="lazy" alt="A spoon sprinkles chia seeds over a bowl of yoghurt topped with blueberries and chopped nuts">
+                <figcaption>
+                  <strong>Build the bowl</strong>
+                  <p>Add the blueberries and nuts, then sprinkle the chia seeds over the top.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="gourmet-serving">
+              <figure>
+                <img data-oppa-src="/assets/gourmet-yoghurt-coach-chia.webp" data-noona-src="/assets/noona-gourmet-yoghurt.webp" data-noona-alt="Your gourmet coach sprinkles chia over yoghurt, blueberries, and nuts" width="1080" height="720" loading="lazy" alt="Your gourmet coach sprinkles chia seeds over Greek yoghurt with blueberries and nuts">
+                <figcaption>
+                  <strong>Serve chilled</strong>
+                  <p>“Add the nuts just before eating so they stay crunchy.” <span>— Your gourmet coach</span></p>
+                </figcaption>
+              </figure>
+            </li>
+          </ol>
+        </article>
+        <article class="gourmet-recipe" aria-labelledby="microwave-oats-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="microwave-oats-title">Microwave oats with banana and nuts</h3>
+            <p>For one serving, use ½ cup rolled oats, 1 egg, ¾ cup unsweetened soy milk, 1 tbsp mixed nuts and ½ a banana.</p>
+          </header>
+          <ol class="gourmet-steps">
+            <li>
+              <figure>
+                <img src="/assets/gourmet-microwave-oats-prep.webp" width="720" height="480" loading="lazy" alt="Rolled oats, an egg, soy milk, mixed nuts and half a banana on the counter">
+                <figcaption>
+                  <strong>Mix the oats</strong>
+                  <p>Whisk the egg and soy milk together in a deep microwave-safe bowl, then stir in the oats.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="/assets/gourmet-microwave-oats-cook.webp" width="720" height="480" loading="lazy" alt="A bowl of cooked oats inside an open microwave">
+                <figcaption>
+                  <strong>Microwave and stir</strong>
+                  <p>Cover loosely with a microwave-safe lid. Microwave on high for 1 minute, stir, then cook in 30-second bursts, stirring each time, until the oats reach 74°C throughout. Let stand covered for 2 minutes.</p>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="gourmet-serving">
+              <figure>
+                <img data-oppa-src="/assets/gourmet-oats-coach-spoon.webp" data-noona-src="/assets/noona-gourmet-oats.webp" data-noona-alt="Your gourmet coach holds a spoon beside her banana and nut oats" width="1080" height="720" loading="lazy" alt="Your gourmet coach holds a spoon over a bowl of oats with banana and mixed nuts">
+                <figcaption>
+                  <strong>Add the toppings</strong>
+                  <p>Slice half a banana and add it to the cooked oats with the mixed nuts. “I slice the banana while the oats rest.” <span>— Your gourmet coach</span></p>
+                </figcaption>
+              </figure>
+            </li>
+          </ol>
+        </article>
+      </details>
+      <details class="gourmet-section">
+        <summary><h2>Healthy bread</h2></summary>
+        <article class="gourmet-recipe" aria-labelledby="rainbows-bread-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="rainbows-bread-title">Rainbows Original Sprouted 7-Grains Bread</h3>
+          </header>
+          <div class="gourmet-bread-photos">
+            <img src="/assets/gourmet-rainbows-bread.webp" width="846" height="850" loading="lazy"
+                 alt="The original Rainbows Sprouted 7-Grains Bread loaf in its green packaging">
+            <img data-oppa-src="/assets/gourmet-rainbows-bread-coach.webp" data-noona-src="/assets/noona-gourmet-rainbows.webp" data-noona-alt="Your gourmet coach shows slices of sprouted multigrain bread" width="1020" height="680" loading="lazy"
+                 alt="The gourmet coach holds up a loaf of Rainbows Original Sprouted 7-Grains Bread">
+          </div>
+          <div class="gourmet-bread-note">
+            <h4>Why I like it</h4>
+            <p>“The first ingredient is sprouted wheat. This loaf also uses sprouted grains and legumes, including oats, soy and lentils, which add fibre and plant protein. I’d toast a slice for our avocado and scrambled egg breakfast.”</p>
+            <p>Contains wheat, gluten and soy. <a href="https://rainbowssprouted.com/shop/the-original-sprouted-7-grains-bread/">See the baker’s ingredient list</a>.</p>
+          </div>
+        </article>
+        <article class="gourmet-recipe" aria-labelledby="yooky-bread-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="yooky-bread-title">Yooky Bites Flaxseed Oat Sourdough Toast</h3>
+          </header>
+          <div class="gourmet-bread-photos">
+            <img src="/assets/gourmet-yooky-sourdough.webp" width="641" height="641" loading="lazy"
+                 alt="Yooky Bites product photo of sliced flaxseed oat sourdough with an oat-flake crust">
+            <img data-oppa-src="/assets/gourmet-yooky-coach-slice.webp" data-noona-src="/assets/noona-gourmet-yooky.webp" data-noona-alt="Your gourmet coach holds up a slice of flaxseed oat sourdough" width="1080" height="720" loading="lazy"
+                 alt="The gourmet coach lifts a slice beside a flaxseed oat sourdough loaf">
+          </div>
+          <div class="gourmet-bread-note">
+            <h4>Why I like it</h4>
+            <p>“The oats and flaxseed add a nutty bite, and the baker lists fibre and protein in this loaf. I’d toast a slice and top it with mashed avocado and tomato.”</p>
+            <p><a href="https://yookybites.com/blogs/news/why-you-need-to-choose-sourdough-low-carb-bread">See the baker’s nutrition information</a>.</p>
+          </div>
+        </article>
+        <article class="gourmet-recipe" aria-labelledby="wholewheat-sourdough-title">
+          <header class="gourmet-recipe-heading">
+            <h3 id="wholewheat-sourdough-title">Yin’s Sourdough</h3>
+          </header>
+          <div class="gourmet-bread-photos">
+            <img src="/assets/gourmet-wholewheat-sourdough.webp" width="720" height="720" loading="lazy"
+                 alt="A round wholewheat sourdough loaf and two slices on a wooden board">
+            <img data-oppa-src="/assets/gourmet-yin-coach-loaf.webp" data-noona-src="/assets/noona-gourmet-yin.webp" data-noona-alt="Your gourmet coach cradles a round wholewheat sourdough loaf" width="1080" height="720" loading="lazy"
+                 alt="The gourmet coach cradles a round wholewheat sourdough loaf">
+          </div>
+          <div class="gourmet-bread-note">
+            <h4>Why I like it</h4>
+            <p>“I’d pick Yin’s Whole Wheat Sourdough for breakfast. Whole wheat retains the bran and germ, which provide fibre and other nutrients. Try it toasted with scrambled eggs.”</p>
+            <p>Yin’s says it ferments its loaves with a natural sourdough starter and leaves out preservatives, additives and artificial colours. Photos are serving illustrations.</p>
+            <p><a href="https://yinssourdough.com/">Visit Yin’s Sourdough</a></p>
+          </div>
+        </article>
+      </details>
+      <details class="gourmet-section">
+        <summary><h2>Healthy eating out</h2></summary>
+        <div class="gourmet-recipe">
+          <figure class="gourmet-dining-coach">
+            <img data-oppa-src="/assets/gourmet-eating-out-coach.webp" data-noona-src="/assets/noona-gourmet-eating-out.webp" data-noona-alt="Your gourmet coach shares eating-out ideas beside a bowl of fish, rice, and greens" width="1140" height="760" loading="lazy"
+                 alt="The gourmet coach at a café table with a bowl of fish, rice and greens">
+            <figcaption>“Eating out healthily can be a challenge. I start with vegetables and a protein I enjoy, then add sauce or dressing to taste. Here are three places I’d try for a tasty meal.” <span>— Your gourmet coach</span></figcaption>
+          </figure>
+          <div class="gourmet-dining-options">
+            <section aria-labelledby="dining-young-sanna-mee">
+              <h3 id="dining-young-sanna-mee">Young Sanna Mee</h3>
+              <img data-oppa-src="/assets/gourmet-sanna-mee-coach.webp" data-noona-src="/assets/noona-gourmet-sanna-mee.webp" data-noona-alt="Your gourmet coach lifts noodles with chopsticks from a bowl of fish and greens" width="840" height="560" loading="lazy"
+                   alt="The gourmet coach lifts noodles with chopsticks from a bowl of fish and greens">
+              <p>Try Fish Sanna Mee for a warm bowl of noodles, fish and vegetables. Ask for extra greens if they’re available.</p>
+              <p class="gourmet-dining-reason"><strong>Why I like it</strong> “You get protein from the fish and fibre from the vegetables in one warm bowl.”</p>
+              <a href="https://youngsannamee.com/young-sanna-mee-menu/">Young Sanna Mee menu</a>
+            </section>
+            <section aria-labelledby="dining-fish-bowl">
+              <h3 id="dining-fish-bowl">The Fish Bowl</h3>
+              <img data-oppa-src="/assets/gourmet-fish-bowl-coach.webp" data-noona-src="/assets/noona-gourmet-fish-bowl.webp" data-noona-alt="Your gourmet coach points to a small dish of sauce beside a poké bowl" width="840" height="560" loading="lazy"
+                   alt="The gourmet coach points to sauce served on the side of a poké bowl">
+              <p>Build a poké bowl with greens or brown rice, tofu or a cooked protein, and vegetable toppings. Ask for sauce on the side.</p>
+              <p class="gourmet-dining-reason"><strong>Why I like it</strong> “I can add plenty of vegetables, pick a protein I enjoy and season the bowl a little at a time.”</p>
+              <a href="https://thefishbowl.my/menu-2/">The Fish Bowl menu</a>
+            </section>
+            <section aria-labelledby="dining-salad-atelier">
+              <h3 id="dining-salad-atelier">Salad Atelier</h3>
+              <img data-oppa-src="/assets/gourmet-salad-atelier-coach.webp" data-noona-src="/assets/noona-gourmet-salad.webp" data-noona-alt="Your gourmet coach lifts a forkful of chickpeas and greens" width="840" height="560" loading="lazy"
+                   alt="The gourmet coach lifts a forkful of chickpeas and greens from a salad bowl">
+              <p>Start a DIY bowl with garden greens, add roasted chicken or chickpeas, then pick vegetables you enjoy. Add dressing to taste.</p>
+              <p class="gourmet-dining-reason"><strong>Why I like it</strong> “Chickpeas bring fibre and plant protein. They’re my pick when I want a meat-free salad that feels like lunch.”</p>
+              <a href="https://saladatelier.com/salad-atelier-menu/">Salad Atelier menu</a>
+            </section>
+          </div>
+          <p class="gourmet-dining-caption">Photos illustrate serving ideas.</p>
+        </div>
+      </details>
+    </template></div>
+    <div id="dashboard-coaches" class="trainer-page dashboard-pane" hidden>
+      <p role="status" hidden></p>
+      <p class="diet-error" role="alert" hidden></p>
+      <button class="account-button" type="button" hidden>Try again</button>
+      <div class="dashboard-pane-content"></div>
+    </div>
+    <div id="dashboard-weight" class="trainer-page dashboard-pane" hidden>
+      <p role="status" hidden></p>
+      <p class="diet-error" role="alert" hidden></p>
+      <button class="account-button" type="button" hidden>Try again</button>
+      <div class="dashboard-pane-content"></div>
+    </div>
+    <div id="dashboard-messages" class="dashboard-pane" hidden>
+      <p role="status" hidden></p>
+      <p class="diet-error" role="alert" hidden></p>
+      <p id="coach-message-change" class="visually-hidden" role="status"></p>
+      <div class="coach-message-history"></div>
+      <button class="account-button" type="button" hidden>Older messages</button>
+    </div>
+    <div id="dashboard-progress" hidden>
+      <p role="status">Loading your progress…</p>
+      <p class="diet-error" role="alert" hidden></p>
+      <button class="account-button" id="progress-retry" type="button" hidden>Try again</button>
+      <div id="progress-timeline" hidden>
+        <section class="diet-panel maintenance-celebration" id="maintenance-celebration" aria-labelledby="maintenance-celebration-title" hidden>
+          <img alt="" width="1536" height="1147" decoding="async" hidden>
+          <div>
+            <h2 id="maintenance-celebration-title">You cleared every level!</h2>
+            <p id="maintenance-message"></p>
+            <p>Welcome to Maintenance. Keep logging your final-level habits each week.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+    <p id="dashboard-loading" role="status" hidden>Loading your plan…</p>
+    <div id="dashboard-programme">
+      <p class="programme-stage" id="programme-stage" hidden></p>
+      <section class="steady-coach" id="steady-coach" aria-labelledby="steady-coach-title" hidden>
+        <img width="600" height="400" alt="" hidden>
+        <div class="steady-coach-copy">
+          <h2 id="steady-coach-title">Your diet coach</h2>
+          <div class="steady-coach-message" aria-live="polite" aria-atomic="true">
+            <p id="steady-coach-pace" class="steady-coach-pace" hidden></p>
+            <p id="steady-coach-line" tabindex="-1"></p>
+            <p id="steady-coach-detail"></p>
+          </div>
+        </div>
+      </section>
+      <section class="diet-panel calorie-review-card" id="calorie-review-card" aria-labelledby="calorie-review-title" hidden>
+        <div>
+          <h2 id="calorie-review-title">Weekly calorie review</h2>
+          <p>Save meal and snack photos as you go, then estimate one day’s calories.</p>
+        </div>
+        <button class="account-button" type="button" aria-haspopup="dialog">Open calorie review</button>
+      </section>
+      <p id="diet-loading" role="status">Loading your plan…</p>
+      <form class="diet-panel diet-start" id="diet-start-form" tabindex="-1" hidden>
+        <fieldset class="diet-calendar">
+          <legend>Start date (Monday)</legend>
+          <div class="diet-calendar-navigation">
+            <button class="account-button" id="diet-calendar-previous" type="button" aria-label="Previous month">Previous</button>
+            <p id="diet-calendar-month" aria-live="polite"></p>
+            <button class="account-button" id="diet-calendar-next" type="button" aria-label="Next month">Next</button>
+          </div>
+          <div class="diet-calendar-grid diet-calendar-weekdays" aria-hidden="true">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+          </div>
+          <div class="diet-calendar-grid" id="diet-calendar-days" role="group" aria-label="Calendar dates"></div>
+        </fieldset>
+        <p id="diet-calendar-selection" class="diet-calendar-selection" aria-live="polite"></p>
+        <button class="button" id="diet-start-plan" type="submit">Start diet and exercise</button>
+        <a class="account-button" href="/dashboard?plan=weight&amp;entry=start" data-dashboard-pane="weight">Add starting weight (optional)</a>
+      </form>
+      <p class="diet-panel" id="diet-scheduled" hidden></p>
+      <div id="diet-active" hidden>
+        <section class="diet-panel diet-poster" id="diet-poster" aria-labelledby="diet-level">
+          <div class="diet-poster-heading">
+            <div>
+              <h2 id="diet-level"></h2>
+              <p class="diet-poster-title" id="diet-poster-title"></p>
+            </div>
+            <div class="diet-poster-art" aria-hidden="true"></div>
+          </div>
+          <ul id="diet-rules" role="list"></ul>
+        </section>
+        <section class="diet-panel programme-progress" aria-labelledby="programme-progress-title" id="programme-progress" hidden>
+          <h2 id="programme-progress-title">Level progress</h2>
+          <strong id="programme-progress-count"></strong>
+          <progress id="programme-progress-bar" max="1" value="0" aria-labelledby="programme-progress-title"></progress>
+          <p id="programme-progress-status"></p>
+        </section>
+        <section class="diet-panel diet-weekly-progress" id="diet-weekly-progress" aria-labelledby="diet-progress-title" hidden>
+          <h2 id="diet-progress-title">Weekly diet progress</h2>
+          <p id="diet-progress-cleared" hidden></p>
+          <div class="diet-progress-totals">
+            <span id="diet-progress-day"></span>
+            <strong id="diet-progress-count"></strong>
+          </div>
+          <div class="diet-progress-meter">
+            <progress id="diet-progress-bar" max="1" value="0" aria-label="Weekly diet check-ins"></progress>
+            <span id="diet-progress-marker" aria-hidden="true"></span>
+          </div>
+          <p id="diet-progress-target"></p>
+          <p id="diet-progress-message" aria-live="polite"></p>
+          <ul id="diet-progress-rules"></ul>
+        </section>
+        <section class="diet-panel diet-week" aria-labelledby="diet-week-title">
+          <h2 id="diet-week-title">This week</h2>
+          <p id="plan-check-instruction">Check each day you followed every rule.</p>
+          <p id="exercise-step-progress" aria-live="polite" hidden></p>
+          <div id="exercise-day-labels" class="exercise-day exercise-column-labels" aria-hidden="true" hidden>
+            <span>Day</span><span id="exercise-step-column">Steps</span><span id="exercise-walk-column">Walks</span>
+          </div>
+          <div id="diet-days" class="diet-days"></div>
+          <div class="diet-week-actions" id="diet-week-actions">
+            <button class="account-button" id="diet-check-week" type="button">Check all days so far</button>
+            <button class="account-button" id="diet-uncheck-week" type="button">Uncheck all days so far</button>
+          </div>
+        </section>
+        <section class="diet-panel assigned-workouts" id="assigned-workouts" aria-labelledby="assigned-workouts-title" hidden>
+          <h2 id="assigned-workouts-title">Workouts</h2>
+          <div id="assigned-workout-list"></div>
+          <div id="exercise-counts" class="exercise-counts" hidden>
+            <article class="assigned-workout">
+              <h3 id="exercise-workout-label">Workout sessions</h3>
+              <p id="exercise-workout-target"></p>
+              <div role="group" aria-labelledby="exercise-workout-label">
+                <button class="account-button" type="button" data-metric="workouts" data-delta="-1" aria-label="Remove workout">−</button>
+                <output data-count="workouts" aria-label="Workout count"></output>
+                <button class="account-button" type="button" data-metric="workouts" data-delta="1" aria-label="Add workout">+</button>
+                <span>sessions done</span>
+              </div>
+              <section class="exercise-guide" id="exercise-guide" aria-labelledby="exercise-guide-title" hidden>
+                <h4 id="exercise-guide-title">Workout guidance</h4>
+                <label for="exercise-workout-type">Workout type</label>
+                <select id="exercise-workout-type"></select>
+                <div class="exercise-video" id="exercise-video" hidden>
+                  <p id="exercise-video-title"></p>
+                  <p id="exercise-video-details"></p>
+                  <a id="exercise-video-link" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </section>
+            </article>
+          </div>
+        </section>
+      </div>
+      <button class="account-button diet-reset" id="diet-reset" type="button" aria-haspopup="dialog" hidden>Reset plan</button>
+      <p class="diet-error" id="diet-error" role="alert" hidden></p>
+      <button class="account-button" id="diet-retry" type="button" hidden>Try again</button>
+      <p class="visually-hidden" id="diet-saved" role="status"></p>
+    </div>
+    <noscript>Enable JavaScript to use your diet plan.</noscript>
+  </main>
+  <dialog class="account-dialog calorie-dialog" id="calorie-review-dialog" aria-labelledby="calorie-dialog-title">
+    <button class="account-close" type="button" aria-label="Close calorie review">×</button>
+    <h2 id="calorie-dialog-title" tabindex="-1">Weekly calorie review</h2>
+    <p role="status" hidden></p>
+    <div class="calorie-fields"></div>
+    <p class="account-error" role="alert" hidden></p>
+  </dialog>
+  <dialog id="coach-moment" class="account-dialog coach-moment" aria-labelledby="coach-moment-title" aria-describedby="coach-moment-quote">
+    <form method="dialog">
+      <button class="account-close" aria-label="Close coach message" autofocus>×</button>
+      <h2 id="coach-moment-title"></h2>
+      <img alt="" hidden>
+      <p id="coach-moment-quote"></p>
+      <p class="account-error" role="alert" hidden></p>
+      <button class="button account-submit" type="submit">Continue</button>
+    </form>
+  </dialog>
+  <dialog id="delete-coach-message" class="account-dialog diet-reset-dialog" aria-labelledby="delete-coach-message-title" aria-describedby="delete-coach-message-detail">
+    <h2 id="delete-coach-message-title">Delete this message?</h2>
+    <p id="delete-coach-message-detail"></p>
+    <form class="diet-reset-actions">
+      <button class="account-button" type="button" autofocus>Cancel</button>
+      <button class="button" type="submit">Delete message</button>
+    </form>
+    <p class="diet-error" role="alert" hidden></p>
+  </dialog>
+  <dialog id="greeting-name-dialog" class="account-dialog" aria-labelledby="greeting-name-title">
+    <form method="dialog"><button class="account-close" aria-label="Close name editor">×</button></form>
+    <h2 id="greeting-name-title">What should we call you?</h2>
+    <form id="greeting-name-form">
+      <label for="greeting-name">Greeting name (optional)</label>
+      <input id="greeting-name" maxlength="60" autocomplete="given-name" autofocus>
+      <p class="account-error" id="greeting-name-error" role="alert" hidden></p>
+      <button class="button account-submit" type="submit">Save name</button>
+    </form>
+  </dialog>
+  <dialog class="account-dialog diet-reset-dialog" id="diet-reset-dialog" aria-labelledby="diet-reset-title" aria-describedby="diet-reset-warning">
+    <h2 id="diet-reset-title">Reset your plan?</h2>
+    <p id="diet-reset-warning">This clears both your diet and exercise tracking and start dates. You can then choose a new Monday.</p>
+    <div class="diet-reset-actions">
+      <button class="account-button" id="diet-reset-cancel" type="button" autofocus>Cancel</button>
+      <button class="button" id="diet-reset-confirm" type="button">Reset plan</button>
+    </div>
+    <p class="diet-error" id="diet-reset-error" role="alert" hidden></p>
+  </dialog>
+</body>
+</html>

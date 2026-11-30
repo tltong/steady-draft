@@ -1,0 +1,1 @@
+ALTER TABLE `trainer_plan_versions` ADD `new_plan` integer;

@@ -1,0 +1,1 @@
+ALTER TABLE `trainer_plan_versions` ADD `source_plan_id` text;
